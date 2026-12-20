@@ -1,0 +1,101 @@
+Snake - Licence d'utilisation
+Copyright (c) 2025-2026 undefined.boy. Tous droits réservés.
+
+(English version below.)
+
+Le jeu Snake (code, images, textes et installateur) appartient à undefined.boy.
+Son code est visible ici, mais le jeu n'est ni libre ni « open source ».
+
+1. Ce qui est permis
+
+   Télécharger le jeu, l'installer et y jouer, gratuitement et pour un usage
+   personnel.
+
+2. Ce qui est interdit sans l'accord écrit d'undefined.boy
+
+   - Modifier le jeu ou en tirer une autre version.
+   - Copier ou réutiliser le code, les images ou les textes dans un autre
+     projet, en entier ou en partie.
+   - Republier ou redistribuer le jeu, même sans le modifier. Partager le lien
+     vers ce dépôt est permis.
+   - Vendre le jeu ou s'en servir pour gagner de l'argent.
+   - Retirer ou remplacer le nom de l'auteur.
+
+   Pour demander un accord : https://github.com/Sweezyskz/Snake/issues
+
+3. Ce qui ne vient pas d'undefined.boy
+
+   Ces éléments gardent leur propre licence, et ce texte ne retire aucun des
+   droits qu'elle donne :
+
+   - Python (licence PSF), pygame-ce (LGPL 2.1) et les bibliothèques qu'ils
+     contiennent, fournis avec l'installateur. Comme la LGPL le demande, chacun
+     peut remplacer pygame-ce par une version modifiée et, pour cela, modifier
+     le jeu pour son propre usage et faire l'ingénierie inverse nécessaire à la
+     mise au point. Source de pygame-ce :
+     https://github.com/pygame-community/pygame-ce
+   - La police Caveat Brush (SIL Open Font License 1.1) : voir polices/OFL.txt
+   - Les bruits de repas (CC0, domaine public) : voir sons/SOURCES.txt
+
+4. GitHub
+
+   Ce dépôt est public. Les conditions d'utilisation de GitHub permettent à ses
+   utilisateurs de le consulter et d'en faire une copie sur GitHub (« fork »).
+   Cela ne leur donne aucun autre droit.
+
+5. Garantie
+
+   Le jeu est fourni « tel quel », sans garantie. Dans les limites prévues par
+   la loi, undefined.boy n'est pas responsable des dommages liés à son
+   utilisation.
+
+
+-------------------------------------------------------------------------------
+
+Snake - License
+Copyright (c) 2025-2026 undefined.boy. All rights reserved.
+
+This is a translation. If the two versions differ, the French one prevails.
+
+The game Snake (code, artwork, text and installer) belongs to undefined.boy.
+Its code is visible here, but the game is neither free software nor open source.
+
+1. What is allowed
+
+   Downloading, installing and playing the game, free of charge and for
+   personal use.
+
+2. What is forbidden without written permission from undefined.boy
+
+   - Modifying the game or making another version from it.
+   - Copying or reusing the code, artwork or text in another project, in whole
+     or in part.
+   - Republishing or redistributing the game, even unmodified. Sharing the link
+     to this repository is allowed.
+   - Selling the game or using it to make money.
+   - Removing or replacing the author's name.
+
+   To ask for permission: https://github.com/Sweezyskz/Snake/issues
+
+3. What does not come from undefined.boy
+
+   These parts keep their own licenses, and nothing here takes away the rights
+   those licenses give:
+
+   - Python (PSF license), pygame-ce (LGPL 2.1) and the libraries they contain,
+     shipped with the installer. As the LGPL requires, anyone may replace
+     pygame-ce with a modified version and, for that purpose, modify the game
+     for their own use and do the reverse engineering needed for debugging.
+     pygame-ce source: https://github.com/pygame-community/pygame-ce
+   - The Caveat Brush font (SIL Open Font License 1.1): see polices/OFL.txt
+   - The eating sounds (CC0, public domain): see sons/SOURCES.txt
+
+4. GitHub
+
+   This repository is public. GitHub's Terms of Service allow its users to view
+   it and to copy it within GitHub ("fork"). This gives them no other right.
+
+5. Warranty
+
+   The game is provided "as is", without warranty. To the extent permitted by
+   law, undefined.boy is not liable for damage related to its use.

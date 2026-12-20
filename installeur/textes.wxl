@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Textes de l'assistant qui remplacent ceux fournis par WiX -->
+<WixLocalization Culture="fr-FR" Codepage="1252" xmlns="http://wixtoolset.org/schemas/v4/wxl">
+  <String Id="WelcomeDlgDescription" Value="Snake, un jeu fait par undefined.boy, va être installé sur cet ordinateur. Cliquez sur Suivant pour continuer." />
+  <String Id="InstallDirDlgDescription" Value="Cliquez sur Suivant, ou sur Modifier pour choisir un autre dossier." />
+</WixLocalization>

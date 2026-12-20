@@ -1,0 +1,11 @@
+D'où viennent les sons
+
+croque1.wav à croque4.wav : extraits de « 7 Eating Crunches », de StarNinjas et Tito
+https://opengameart.org/content/7-eating-crunches
+
+bonus.wav : extrait de « 202 More Sound Effects », d'OwlishMedia, avec une petite bulle ajoutée
+https://opengameart.org/content/202-more-sound-effects
+
+Ces enregistrements sont en CC0 (domaine public) : on peut les utiliser et les modifier librement.
+
+bois.wav, choc.wav et record.wav : fabriqués par dessins/sons.py

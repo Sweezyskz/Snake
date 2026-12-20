@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Recette de l'installateur, utilisée par fabriquer.py. Installation pour l'utilisateur en cours : pas besoin d'être administrateur. -->
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs" xmlns:ui="http://wixtoolset.org/schemas/v4/wxs/ui">
+  <Package Name="Snake" Manufacturer="undefined.boy" Version="$(Version)" Language="1036" Codepage="1252"
+           UpgradeCode="E6B1C2C9-6C0B-4B0E-9C43-5B7A0C1F52D8" Scope="perUser">
+    <SummaryInformation Description="Snake, fait par undefined.boy" Codepage="1252" />
+    <MajorUpgrade AllowSameVersionUpgrades="yes" DowngradeErrorMessage="Une version plus récente de Snake est déjà installée." />
+    <MediaTemplate EmbedCab="yes" CompressionLevel="high" />
+
+    <Icon Id="icone.ico" SourceFile="icone.ico" />
+    <Property Id="ARPPRODUCTICON" Value="icone.ico" />
+
+    <StandardDirectory Id="LocalAppDataFolder">
+      <Directory Name="Programs">
+        <Directory Id="INSTALLFOLDER" Name="Snake" />
+      </Directory>
+    </StandardDirectory>
+    <StandardDirectory Id="ProgramMenuFolder" />
+    <StandardDirectory Id="DesktopFolder" />
+
+    <Files Directory="INSTALLFOLDER" Include="$(Jeu)\**" />
+    <Component Directory="INSTALLFOLDER">
+      <Shortcut Id="Menu" Directory="ProgramMenuFolder" Name="Snake" Target="[INSTALLFOLDER]Snake.exe" WorkingDirectory="INSTALLFOLDER" Icon="icone.ico" />
+      <Shortcut Id="Bureau" Directory="DesktopFolder" Name="Snake" Target="[INSTALLFOLDER]Snake.exe" WorkingDirectory="INSTALLFOLDER" Icon="icone.ico" />
+      <RegistryValue Root="HKCU" Key="Software\undefined.boy\Snake" Name="Raccourcis" Type="integer" Value="1" KeyPath="yes" />
+    </Component>
+
+    <!-- Assistant : bienvenue, dossier, installation, fin (avec la case « Lancer Snake ») -->
+    <ui:WixUI Id="WixUI_InstallDir" InstallDirectory="INSTALLFOLDER" />
+    <WixVariable Id="WixUIDialogBmp" Value="fond.bmp" />
+    <WixVariable Id="WixUIBannerBmp" Value="bandeau.bmp" />
+    <Property Id="WIXUI_EXITDIALOGOPTIONALCHECKBOXTEXT" Value="Lancer Snake" />
+    <Property Id="WIXUI_EXITDIALOGOPTIONALCHECKBOX" Value="1" />
+    <CustomAction Id="Lancer" Directory="INSTALLFOLDER" ExeCommand="&quot;[INSTALLFOLDER]Snake.exe&quot;" Return="asyncNoWait" />
+    <UI>
+      <Publish Dialog="ExitDialog" Control="Finish" Event="DoAction" Value="Lancer" Condition="WIXUI_EXITDIALOGOPTIONALCHECKBOX = 1 AND NOT Installed" />
+      <!-- On saute la page de licence -->
+      <Publish Dialog="WelcomeDlg" Control="Next" Event="NewDialog" Value="InstallDirDlg" Order="9" Condition="NOT Installed" />
+      <Publish Dialog="InstallDirDlg" Control="Back" Event="NewDialog" Value="WelcomeDlg" Order="9" />
+    </UI>
+  </Package>
+</Wix>

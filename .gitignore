@@ -1,0 +1,5 @@
+# Record, réglages et journal du joueur
+data.txt
+log.txt
+
+__pycache__/
